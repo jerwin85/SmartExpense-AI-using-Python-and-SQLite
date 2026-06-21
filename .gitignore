@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+database/*.db
+charts/generated/
+reports/generated/
+work_*/
